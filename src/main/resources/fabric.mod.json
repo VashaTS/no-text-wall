@@ -3,7 +3,7 @@
 	"id": "notextwall",
 	"version": "${version}",
 	"name": "No Text Wall",
-	"description": "Client-side: hides chat and server messages that are too long (walls of text pasted through Discord bridges etc.). Hover the notice to preview, click to reveal. Configurable with /notextwall or Mod Menu + Cloth Config. English, Polish and Simplified Chinese.",
+	"description": "Client-side: hides chat and server messages that are too long (walls of text pasted through Discord bridges etc.). Hover the notice to preview, click to reveal. Configurable with /notextwall or Mod Menu + Cloth Config. English, Polish, Simplified Chinese, German and French.",
 	"authors": [
 		"Vasha"
 	],
