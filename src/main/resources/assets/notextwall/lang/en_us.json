@@ -1,4 +1,5 @@
 {
+	"notextwall.prefix": "[NoTextWall]",
 	"notextwall.notice": "Long message hidden (%s).",
 	"notextwall.notice.chars": "%s characters",
 	"notextwall.notice.lines": "%s lines",
