@@ -86,7 +86,7 @@ public class NoTextWall implements ClientModInitializer {
 	}
 
 	public static MutableComponent prefix() {
-		return Component.literal("[NoTextWall] ").withStyle(ChatFormatting.DARK_AQUA);
+		return Component.translatable("notextwall.prefix").append(" ").withStyle(ChatFormatting.DARK_AQUA);
 	}
 
 	/** Prints a message into the local chat without it being filtered by this mod. */
