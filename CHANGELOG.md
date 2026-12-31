@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.0.2 (Minecraft 26.3, Fabric)
+- Simplified Chinese translation (`zh_cn`).
+- Chat prefix `[NoTextWall]` is now a language key.
+
 ## 1.0.1 (Minecraft 26.2 / 26.3, Fabric)
 - Homes+ exception: `/listhomes` lists and other Homes+ messages are no longer hidden when they exceed the length or line limit.
   Messages are recognised by a Homes+ insertion tag, and by the `/listhomes` text pattern used in Homes+ 1.1.1 and earlier.

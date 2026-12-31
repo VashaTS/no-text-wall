@@ -1,4 +1,5 @@
 {
+	"notextwall.prefix": "[NoTextWall]",
 	"notextwall.notice": "Ukryto długą wiadomość (%s).",
 	"notextwall.notice.chars": "znaków: %s",
 	"notextwall.notice.lines": "linii: %s",
