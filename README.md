@@ -20,7 +20,7 @@ Port of my original [No Text Wall [Fabric] for 1.20.4 on CurseForge](https://leg
 - **Client command** `/notextwall` (alias `/ntw`) changes the config in-game. This was the feature planned for 0.3.
 - **Mod Menu + Cloth Config** settings screen. Both are optional: without them the mod uses the config file and the command.
 - Changes apply **immediately**, no restart needed. On load, new options are added to an old config file automatically.
-- English, Polish and Simplified Chinese translations, following the game language.
+- English, Polish, Simplified Chinese, German and French translations, following the game language.
 - **Entirely client side**: it only affects the messages you see. Servers do not need it.
 - **Homes+ exception** (on by default): `/listhomes` lists and other Homes+ messages are not hidden, even when they are longer than the limit. Turn this off with `/notextwall allowHomesPlus false` if you want them filtered too.
 
