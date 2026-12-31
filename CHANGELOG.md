@@ -1,5 +1,8 @@
 # Changelog
 
+## 1.0.4 (Minecraft 26.4, Fabric)
+- German (`de_de`) and French (`fr_fr`) translations.
+
 ## 1.0.3 (Minecraft 26.4, Fabric)
 - Simplified Chinese translation (`zh_cn`).
 - Chat prefix `[NoTextWall]` is now a language key.
