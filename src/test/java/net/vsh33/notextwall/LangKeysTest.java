@@ -22,17 +22,19 @@ class LangKeysTest {
 	private static final Pattern PLACEHOLDER = Pattern.compile("%(?:\\d+\\$)?s");
 
 	@Test
-	void zhCnHasTheSameKeysAsEnUs() throws IOException {
+	void translationsHaveTheSameKeysAsEnUs() throws IOException {
 		Map<String, String> en = load("en_us.json");
-		Map<String, String> zh = load("zh_cn.json");
-		assertEquals(en.keySet(), zh.keySet(), "zh_cn.json and en_us.json must contain the same keys");
 		assertFalse(en.isEmpty(), "en_us.json should not be empty");
+		for (String locale : new String[] {"zh_cn.json", "de_de.json", "fr_fr.json"}) {
+			Map<String, String> lang = load(locale);
+			assertEquals(en.keySet(), lang.keySet(), locale + " and en_us.json must contain the same keys");
+		}
 	}
 
 	@Test
 	void translationsKeepPlaceholdersAndAreNonBlank() throws IOException {
 		Map<String, String> en = load("en_us.json");
-		for (String locale : new String[] {"en_us.json", "pl_pl.json", "zh_cn.json"}) {
+		for (String locale : new String[] {"en_us.json", "pl_pl.json", "zh_cn.json", "de_de.json", "fr_fr.json"}) {
 			Map<String, String> lang = load(locale);
 			assertEquals(en.keySet(), lang.keySet(), locale + " must contain the same keys as en_us.json");
 			for (Map.Entry<String, String> entry : lang.entrySet()) {
